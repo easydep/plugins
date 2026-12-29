@@ -1,0 +1,26 @@
+{
+  "name": "easydep",
+  "version": "1.0.0",
+  "description": "Describe what you need, and get a matching app or AI agent from the Easydep templates, with what it does and what to prepare.",
+  "author": {
+    "name": "Confera, LLC",
+    "email": "support@easydep.io",
+    "url": "https://easydep.io"
+  },
+  "homepage": "https://easydep.io",
+  "repository": "https://github.com/easydep/plugins",
+  "license": "MIT",
+  "keywords": [
+    "open source",
+    "templates",
+    "hosting",
+    "ai agents",
+    "automation"
+  ],
+  "displayName": "Easydep",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://easydep.io/blog/easydep-in-claude-and-chatgpt",
+  "supportUrl": "https://easydep.io/about",
+  "privacyPolicyUrl": "https://easydep.io/privacy",
+  "termsOfServiceUrl": "https://easydep.io/terms"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "easydep",
+  "description": "Describe what you need, and get a matching app or AI agent from the Easydep templates, with what it does and what to prepare.",
+  "owner": {
+    "name": "Confera, LLC",
+    "email": "support@easydep.io"
+  },
+  "plugins": [
+    {
+      "name": "easydep",
+      "source": "./plugins/easydep",
+      "description": "Describe what you need, and get a matching app or AI agent from the Easydep templates, with what it does and what to prepare."
+    }
+  ]
+}

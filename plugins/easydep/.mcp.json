@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "easydep": {
+      "type": "http",
+      "url": "https://easydep.io/mcp"
+    }
+  }
+}

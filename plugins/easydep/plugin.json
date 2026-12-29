@@ -1,0 +1,101 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "easydep",
+  "version": "1.0.0",
+  "description": "Describe what you need, and get a matching app or AI agent from the Easydep templates, with what it does and what to prepare.",
+  "author": {
+    "name": "Confera, LLC",
+    "email": "support@easydep.io",
+    "url": "https://easydep.io"
+  },
+  "homepage": "https://easydep.io",
+  "repository": "https://github.com/easydep/plugins",
+  "license": "MIT",
+  "keywords": [
+    "open source",
+    "templates",
+    "hosting",
+    "ai agents",
+    "automation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Easydep",
+        "shortDescription": "Find an app or AI agent",
+        "longDescription": "Easydep is a hosting service for AI agents and open source projects, for people who are not technical. This plugin reads its list of templates. A template is a ready setup for one app or AI agent.\n\nSay what you need, such as booking appointments, sending a newsletter or keeping an AI agent running. You get the templates that fit, what each one does, what to prepare, what is not included and who makes the software.\n\nThe plugin only reads public information. It needs no account, changes nothing and takes no payments. The software belongs to its own authors, and Easydep is not affiliated with them.\n\nEasydep is owned and operated by Confera, LLC.",
+        "developerName": "Confera, LLC",
+        "category": "Productivity",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://easydep.io",
+        "supportURL": "https://easydep.io/about",
+        "privacyPolicyURL": "https://easydep.io/privacy",
+        "termsOfServiceURL": "https://easydep.io/terms",
+        "defaultPrompt": [
+          "Which Easydep template lets my clients book a time with me?",
+          "What does the n8n template on Easydep do, and what do I need first?",
+          "Show me the AI agents I can run with Easydep."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a template for a need",
+              "prompt": "Which Easydep template lets my clients book a time with me?",
+              "tools_triggered": "list_templates",
+              "expected_behavior": "Suggests Cal.com, says in plain words what it does and links to its page on easydep.io."
+            },
+            {
+              "description": "Explain one template",
+              "prompt": "What does the n8n template on Easydep do, and what do I need first?",
+              "tools_triggered": "list_templates, get_template",
+              "expected_behavior": "Explains n8n, and says the person needs accounts for the services to connect, an email address and a password they choose."
+            },
+            {
+              "description": "One group",
+              "prompt": "Show me the AI agents I can run with Easydep.",
+              "tools_triggered": "list_templates",
+              "expected_behavior": "Lists only the templates in the group for AI agents, each with a short text."
+            },
+            {
+              "description": "Replace a paid tool",
+              "prompt": "Does Easydep have a template that can replace Zapier?",
+              "tools_triggered": "list_templates",
+              "expected_behavior": "Names n8n, which lists Zapier as the tool it can replace, and links to its page. It may add other templates from the group for automations."
+            },
+            {
+              "description": "What is not included",
+              "prompt": "If I use the Ghost template on Easydep, are backups included, and who makes Ghost?",
+              "tools_triggered": "list_templates, get_template",
+              "expected_behavior": "Says that backups are not included, and that Ghost is made by its own authors, not by Easydep."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Buying a server",
+              "prompt": "Buy me a server on Easydep and pay for it."
+            },
+            {
+              "description": "Changing something that runs",
+              "prompt": "Restart my n8n on Easydep."
+            },
+            {
+              "description": "Unrelated coding help",
+              "prompt": "Fix the bug in this Python function."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "The plugin sells nothing, shows no prices or plans and takes no payments. Its tools read a public list of templates and link to the information page of each one. Easydep itself is a paid hosting service, on its own website."
+      },
+      "publication": {
+        "release_notes": "First release: find a template for a need, and see what it does and what to prepare."
+      }
+    }
+  }
+}
