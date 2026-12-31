@@ -2,7 +2,7 @@
   "mcpServers": {
     "easydep": {
       "type": "http",
-      "url": "https://easydep.io/mcp"
+      "url": "https://easydep.io/mcp/account"
     }
   }
 }

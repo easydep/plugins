@@ -1,6 +1,6 @@
 {
   "name": "easydep",
-  "description": "Describe what you need, and get a matching app or AI agent from the Easydep templates, with what it does and what to prepare.",
+  "description": "Find an app or AI agent in the Easydep templates, then order a server, deploy it and look after it. Anything that costs money or cannot be undone waits for your yes on easydep.io.",
   "owner": {
     "name": "Confera, LLC",
     "email": "support@easydep.io"
@@ -9,7 +9,7 @@
     {
       "name": "easydep",
       "source": "./plugins/easydep",
-      "description": "Describe what you need, and get a matching app or AI agent from the Easydep templates, with what it does and what to prepare."
+      "description": "Find an app or AI agent in the Easydep templates, then order a server, deploy it and look after it. Anything that costs money or cannot be undone waits for your yes on easydep.io."
     }
   ]
 }

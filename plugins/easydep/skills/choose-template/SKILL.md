@@ -24,13 +24,13 @@ Call `get_template` with the slug, then say in plain words:
 - what Easydep does not include (`notIncluded`). Always say this when the data matters to them, because they must keep their own copies
 - who makes it (`madeBy`). The software belongs to its authors, not to Easydep
 
-Then give the page in `url`. The person starts there, on easydep.io.
+Then give the page in `url`, and offer to go on: use the skill `manage-apps` to order a server or deploy.
 
 ## What these tools cannot do
 
-- They only read. They cannot deploy, order, restart, change or delete anything, and cannot see an account.
+- `list_templates` and `get_template` only read. To deploy or to order a server, use the skill `manage-apps`.
 - They do not know licences. Do not call a template open source or free: some have their own licence, and the page links to it.
-- They do not know prices or server sizes. Never guess one. The person sees them on easydep.io.
+- They do not know prices or server sizes. Never guess one. `list_server_sizes` has them.
 - Never ask for a password, a key or a card number. The person types those on easydep.io.
 
 ## Words
