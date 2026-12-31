@@ -3,14 +3,7 @@
   "mcpServers": {
     "easydep": {
       "type": "streamable-http",
-      "url": "https://easydep.io/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://easydep.io/mcp"
     }
   }
 }
